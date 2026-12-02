@@ -1,10 +1,10 @@
 Summary:	Display I/O usage of processes in a top like UI
 Name:		iotop
 Version:	0.6
-Release:	7
+Release:	8
 License:	GPLv2
 Group:		Monitoring
-Url:		https://guichaz.free.fr/iotop/
+Url:		http://guichaz.free.fr/iotop/
 Source0:	http://guichaz.free.fr/iotop/files/%{name}-%{version}.tar.bz2
 BuildRequires:	zlib
 BuildRequires:	pkgconfig(python)
